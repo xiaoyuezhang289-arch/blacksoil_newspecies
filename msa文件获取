@@ -1,0 +1,6 @@
+source /public/home/lcy/miniconda3/bin/activate
+conda activate gtdbtk-2.6.1
+GTDBTK_DATA_PATH="/public/database/GTDB_226/release226/"
+gtdbtk identify   --genome_dir /public/home/zxy/new_species/01.genomes_littletree   --out_dir /public/home/zxy/new_species/01identify_littletree   --cpus 32   --tmpdir /public/home/zxy/new_species/tmp3
+
+gtdbtk align --identify_dir /public/home/zxy/new_species/01identify_littletree --out_dir /public/home/zxy/new_species/02align_littletree --skip_gtdb_refs --cpus 16 --tmpdir /public/home/zxy/new_species/tmp4
