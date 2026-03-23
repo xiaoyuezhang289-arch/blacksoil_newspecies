@@ -1,0 +1,11 @@
+logout 退出71节点
+gunzip ./*.gz 解压缩
+source /public/home/lcy/miniconda3/bin/activate
+conda activate iqtree 
+iqtree -s /public/home/luluotian/desert/6_gtdbtk_2330_4/align/gtdbtk.bac120.user_msa.fasta.gz -m MFP --prefix desert_bac -B 1000 --bnni -T 64
+/public/zyz/project/202309/MbPL2023081824/9_gtdbtk/align
+
+
+source /public/home/lcy/miniconda3/bin/activate
+conda activate iqtree
+iqtree2 -s ./02align/gtdbtk.ar53.user_msa.fasta.gz -m MFP --prefix sedi_arc -B 1000 --bnni -T AUTO
